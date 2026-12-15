@@ -1,6 +1,6 @@
 <img width="2172" height="724" alt="Sergio JG Futuristic Tech Banner" src="https://github.com/user-attachments/assets/3ab2bed6-97ca-479c-bb17-f1ac5da0ed45" />
 
-# Hi, I'm Sergio JG 👋
+# Hi, I'm Sergio Jiménez 👋
 
 ### Software Developer | Java · Spring Boot · Android | IT Technician
 
